@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="jaswanth()">click me</button>
+    <button onclick="divya()">submit</button>
+<br><br>
+    <form onsubmit=" handleform(event)" >
+        <input type="text" placeholder="enter your name" id="mani">
+        <input type="password" placeholder="enter your password" id="likhith">
+        <button>Register</button>
+    </form>
+  
+
+
+
+    <script>
+        function jaswanth(){
+            alert("hellloooo everyoneeeeeeeee")
+        }
+
+        function divya(){
+            console.log("hello rammohannnnn")
+        }
+
+        function handleform(event){
+            event.preventDefault();
+            console.log("helloooooooo teja");
+
+            let email=document.getElementById("mani").value
+            console.log(email)
+
+            let password=document.getElementById("likhith").value
+            console.log(password)
+        }
+    </script>
+</body>
+</html>

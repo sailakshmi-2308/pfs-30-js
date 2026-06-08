@@ -1,0 +1,15 @@
+
+
+h1{
+            /* border:5px solid green;
+            border:5px dashed green; */
+              /* border:5px dotted green */
+                border:5px double green;
+                /* border-width:5px;
+                border-style:double;
+                border-color:green */
+                /* border-top:5px double green; */
+
+                /* border:none */
+
+}

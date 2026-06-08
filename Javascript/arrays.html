@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="products">
+
+    </div>
+    <script>
+        var products=[25,"shirts","shoe",null]
+console.log(products)
+        console.log(products[1])
+      
+        // products.push(89);
+        // console.log(products)
+
+        // products.pop()
+        // console.log(products)
+
+        // products.shift()
+        // console.log(products)
+
+        // products.unshift("rammohan")
+        // console.log(products)
+
+
+        products.splice(1,0,"mani")
+        console.log(products)
+
+
+
+        //array of objects
+console.log("mappppppppp")
+        var product=[
+            {name:"shoe",price:200,color:"blue"},
+            {name:"shirt",price:300,color:"green"},
+            {name:"handbag",price:800,color:"green"}
+        ]
+        product.map((likhith)=>{
+            console.log(likhith.name)
+
+        })
+
+        console.log("pyki chuudu")
+
+        console.log(product[1].name);
+
+       let container= document.getElementById("products")
+        console.log(container)
+        //template literals
+        container.innerHTML=`this is my product- ${product[2].name} - ${product[2].price}`
+
+    </script>
+</body>
+</html>

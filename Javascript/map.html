@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            border:2px solid black;
+            width:50%
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+
+    </div>
+
+    <div id="filterr">
+
+    </div>
+
+    <script>
+        let s=[2,3,4,5,6,7,8]
+        // console.log(s[0],s[1],s[2],s[3])
+
+       let g= s.map((i)=>{  //2 3
+            return i*2  //4 6
+
+        })
+        console.log(g);
+
+       console.log( g.join(" "))
+
+
+        const product=[
+            {name:"shoe",price:200,color:"blue"},
+            {name:"shirt",price:300,color:"green"},
+            {name:"handbag",price:800,color:"green"}
+        ]
+
+        document.getElementById("container").innerHTML=
+        product.map((product)=>{
+            return `
+            <h1>${product.name}</h1>
+            <p>${product.price}</p>
+            <h3>${product.color}</h3>
+            `
+        }).join("")
+
+
+
+        //filter()
+
+       const filterdProducts= product.filter((product)=>product.price>200);
+
+        console.log(filterdProducts);
+
+
+     document.getElementById("filterr").innerHTML= filterdProducts.map((revanth)=>{
+        return `
+        <h1>${revanth.name}</h1>
+        <h1>${revanth.price}</h1>
+        `
+
+        }).join("")
+
+
+    </script>
+</body>
+</html>

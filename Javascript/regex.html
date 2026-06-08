@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validation()" action="https://www.amazon.in/">
+        <input id="name" type="text" placeholder="enter username">
+        <input type="text" placeholder="enter your email" id="email">
+        <button>submit</button>
+    </form>
+
+    <script>
+        function validation(){
+            var username=document.getElementById("name").value;
+            var useremail=document.getElementById("email").value
+            console.log(username);
+            var namecheck= /^[a-zA-Z0-9_]{5,12}$/;
+            var emailcheck=/^[a-zA-Z0-9._%+-]+@codegnan\.com$/;
+            if(!username.match(namecheck)){
+                alert("please enter valid username");
+                return false
+
+            }
+            if(!useremail.match(emailcheck)){
+                alert("enter valid email id");
+                return false
+            }
+            return true
+        }
+    </script>
+</body>
+</html>
